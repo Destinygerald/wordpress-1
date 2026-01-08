@@ -1,0 +1,160 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+r/* Add your CSS code here.
+For example:
+.example {
+	color: red;
+}
+
+.wp-block-post-title {
+	display: none !important;
+}
+For brushing up on your CSS knowledge, check out http://www.w3schools.com/css/css_syntax.asp
+End of comment */ 
+
+
+.hfeed {
+	position: relative;
+}
+
+.site-header {
+	position: absolute;
+	inset: 0;
+	height: 72px;
+}
+
+.ast-primary-header-bar {
+	background-color: rgb(0, 0, 0, .2);
+	border-bottom: none;
+	color: white;
+}
+
+.ast-site-identity .site-title a,
+.ast-builder-menu-1 .menu-item > .menu-link {
+	color: white;
+}
+
+.site-primary-header-wrap > div {
+	 padding: 0 4.6%;
+	
+}
+
+.ast-container {
+	padding: 0;
+}
+
+.elementor-widget-html:has(.banner-search-input-wrapper),
+.elementor-widget-button:has(#banner-search) {
+	height: 100%;
+	width: 24%;
+}
+
+#banner-search {
+	border-radius: 8px;
+	font-weight: 600;
+	width: 100%;
+	height: 100%;
+	padding: 20px 0;
+}
+.banner-search-input-wrapper {
+	width: 100%;
+	height: 100%;
+	position: relative;
+	background-color: rgb(248, 248, 248);
+	border-radius: 8px;
+	overflow: hidden;
+	display: flex;
+	box-shadow: 0 0 2px rgb(0, 0, 0, .3);
+}
+
+.banner-search-input-wrapper > input {
+	width: 100%;
+	height: 100%;
+	border: none;
+	font-size: .72rem;
+	outline: none;
+	padding: 16px 18px;
+	background-color: transparent;
+}
+
+/* header a:visited {
+	color: unset !important;
+} */
+
+.ast-builder-menu-1 .menu-item.current-menu-item > .menu-link {
+	color: #DECB1B !important;
+}
+
+header a:hover {
+	color: #DEbB0B !important;	
+}
+
+.custom-footer {
+	width: 100%;
+	min-height: 300px;
+	display: flex;
+	flex-direction: column;
+	background-color: rgb(40, 40, 28);
+	color: white;
+	position: relative;
+	padding: 40px 4.6%;
+}
+
+.custom-footer-main {
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	position: relative;
+}
+
+.custom-footer-main > div {
+	width: 32%;
+}
+
+.custom-footer-main-logo {
+	display: flex;
+	flex-direction: column;
+}
+
+.custom-footer-main-logo > span:first-child {
+	font-size: clamp(2rem, 4vw, 3.2rem);
+}
+
+.custom-footer-main-logo > span:nth-child(2) {
+	font-size: .8rem;
+}
+
+.custom-footer-main-links {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	row-gap:4px;
+	gap: 4px; 
+	color: white !important;
+	font-size: .72rem;
+	justify-items: center;
+}
+
+.custom-footer-main-links > a,
+.custom-footer-main-links > a:active,
+.custom-footer-main-links > a:visited {
+	color: white;
+	cursor: pointer;
+}
+
+.custom-footer-main-icons {
+	display: flex;
+	justify-content: flex-end;
+	gap: 12px;
+}
+
+.custom-footer-copyright {
+	position: absolute;
+	width: 91.8%;
+	left: 4.6%;
+	border-top: 1px solid rgb(255, 255, 255, .3);
+	padding: 12px;
+	font-size: .72rem;
+	text-align: center;
+	bottom: 0;
+}</style>
+<!-- end Simple Custom CSS and JS -->

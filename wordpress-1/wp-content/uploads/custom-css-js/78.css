@@ -1,0 +1,45 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+/* Add your CSS code here.
+
+For example:
+.example {
+    color: red;
+}
+
+For brushing up on your CSS knowledge, check out http://www.w3schools.com/css/css_syntax.asp
+
+End of comment */ 
+
+.rideshare-wp-header {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	z-index: 2;
+	height: fit-content;
+}
+
+.ride-share-landing-page-body {
+	position: relative;
+	width: 100%;
+	margin-top: 0px !important;
+}
+padding-right: var(--wp--style--root--padding-right);
+.ride-share-landing-page-background-image {
+	margin-top: 0px;
+}
+
+.ride-share-landing-page-background-image .entry-content {
+	padding: 0%;
+}
+
+.elementor-element-809e9c8 {
+	padding-right: var(--wp--style--root--padding-right);
+	padding-left: var(--wp--style--root--padding-left);
+}
+
+footer,
+footer .wp-block-group{
+	background-color: rgb(30, 30, 30) !important;
+}</style>
+<!-- end Simple Custom CSS and JS -->
